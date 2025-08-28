@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunny Cafe🍵</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header-div">
+        <nav class="header-nav">
+            <h1 class="header-h1">Sunny Cafe☕</h1>
+            <a href="">Home</a>
+            <a href="">Price</a>
+            <a href="">Order</a>
+            <a href="">Video</a>
+        </nav>
+    </header>
+
+
+    <section class="wel-sec">
+        <h2 class="Wel-txt">Welcome to coziest cafe in Town!</h2>
+        <p class="wel-par">freshly brewed coffee & homemade dessert made with</p>
+    </section>
+
+    <div class="whole-card">
+
+        <div class="card-1">
+            <img src="capucino.jpeg" alt="image not found" class="cof-img">
+            <div class="title">
+                <p>Cappuccino</p>
+            </div>
+            <div class="Price">$4</div>
+        </div>
+
+
+
+        <div class="card-1">
+            <img src="latte.jpeg" alt="image not found" class="cof-img">
+            <div class="title">
+                <p>Latte</p>
+            </div>
+            <div class="Price">$4.5</div>
+        </div>
+
+
+
+        <div class="card-1">
+            <img src="cc.jpeg" alt="image not found" class="cof-img">
+            <div class="title">
+                <p>Chocolatecake</p>
+            </div>
+            <div class="Price">$5 per slice</div>
+        </div>
+
+        <div class="card-1">
+            <img src="herba .webp" alt="image not found" class="cof-img">
+            <div class="title">
+                <p>capucino</p>
+            </div>
+            <div class="Price">$3.5</div>
+        </div>
+
+        <div class="card-1">
+            <img src="club sandwich.jpg" alt="image not found" class="cof-img">
+            <div class="title">
+                <p>Clubsandwich</p>
+            </div>
+            <div class="Price">$6</div>
+        </div>
+
+        <div class="card-1">
+            <img src="blueberry.jpg" alt="image not found" class="cof-img">
+            <div class="title">
+                <p>capucino</p>
+            </div>
+            <div class="Price">$2.5</div>
+        </div>
+    </div>
+    <div class="table">
+        <center>
+            <table border="1" style="border-collapse: collapse; width: 1000px;">
+                <tr>
+                    <th>Item</th>
+                    <th>Price</th>
+                </tr>
+                <tr>
+                    <td>Cappuccino</td>
+                    <td>$4</td>
+                </tr>
+                <tr>
+                    <td>latte</td>
+                    <td>4.5</td>
+                </tr>
+                <tr>
+                    <td>Chocolate cake</td>
+                    <td>$5</td>
+                </tr>
+                <tr>
+                    <td>Herbal Tea</td>
+                    <td>3.5</td>
+                </tr>
+                <tr>
+                    <td>Club sandwich</td>
+                    <td>$6</td>
+                </tr>
+                <tr>
+                    <td>Blueberry Muffin</td>
+                    <td>$2.5</td>
+                </tr>
+            </table>
+        </center>
+    </div>
+    <div class="foot">
+
+        <h3>Place Your Order</h3>
+        <div class="fieldset">
+            <form action="submit">
+
+                <fieldset style="width: 300px;background-color: white;">
+                    <legend><strong>Personal Info</strong></legend>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name"><br><br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                </fieldset>
+
+                <fieldset style="width: 300px; background-color: white;" class="order-Details">
+                    <legend><strong>Order Details</strong></legend>
+
+                    <label>Choose Drink:</label>
+                    <div class="radio-group">
+                        <input type="radio" id="coffee" name="drink" value="coffee">
+                        <label for="coffee">Coffee</label>
+                        <input type="radio" id="tea" name="drink" value="tea">
+                        <label for="tea">Tea</label>
+                    </div>
+
+                    <label>Add-ons:</label>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="sugar" name="addons" value="sugar">
+                        <label for="sugar">Sugar</label>
+                        <input type="checkbox" id="cream" name="addons" value="cream">
+                        <label for="cream">Cream</label>
+                    </div>
+
+                    <label for="pickup-time">Pickup Time:</label><br>
+                    <input type="time" id="pickup-time" name="pickup-time"><br>
+
+                    <label for="delivery">Delivery Option:</label><br>
+                    <select id="delivery" name="delivery"><br>
+                        <option value="pickup">Pickup</option>
+                        <option value="delivery">Delivery</option>
+                    </select><br>
+
+                    <label for="notes">Notes:</label>
+                    <textarea id="notes" name="notes" rows="3"></textarea>
+                </fieldset>
+
+                <button type="submit" class="submit-button">Submit Order</button>
+            </form>
+        </div>
+
+    </div>
+    <center>
+        <div class="how" style="justify-content: center;">
+            <h2 style="text-align: center;">How our coffee made</h2>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/FVENtXoc1zs?si=_6tmwYcvMJcU6MEP"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </center>
+
+    <footer>
+        &copy;Made by Umar Farook M
+    </footer>
+</body>
+
+</html>
